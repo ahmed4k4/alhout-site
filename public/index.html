@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مكتب الحوت للنقل | احجز عربيتك</title>
+<meta name="description" content="موقع مكتب الحوت للنقل (الحوت جروب). صفحة حجز بسيطة: اختار نوع العربية وحدد مكان الانطلاق والوجهة والموعد، ويوصل الطلب عبر واتساب. تصميم داكن بلون ذهبي وأزرق مستوحى من شعار الحوت.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#top">الحوت للنقل</a>
+<nav><a class="l" href="#cars">أنواع العربيات</a><a class="l" href="#why">ليه الحوت</a><a class="btn" style="padding:8px 18px;font-size:15px" href="#book">احجز الآن</a></nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1>مشوارك مع الحوت يوصل في معاده</h1>
+<p>اختار العربية اللي تناسبك، حدد مكانك ووجهتك والمعاد، وإحنا نأكد معاك على طول.</p>
+<div class="cta"><a class="btn" href="#book">احجز عربية</a><a class="btn ghost" href="#cars">شوف أنواع العربيات</a></div>
+</div>
+<img src="images/logo.jpg" alt="شعار الحوت جروب: حوت أوركا يقفز من الماء داخل دائرة ذهبية">
+</div></div>
+
+<section id="cars"><div class="wrap">
+<h2>أنواع العربيات</h2>
+<p class="sub">اضغط على النوع المناسب وهيتحدد في نموذج الحجز.</p>
+<div class="cars" id="carList"></div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap">
+<div class="book">
+<div id="formBox">
+<h2>احجز مشوارك</h2>
+<p class="sub" style="margin-bottom:0">املا البيانات وهنفتحلك واتساب برسالة الحجز جاهزة.</p>
+<form id="f" novalidate>
+<div class="grid2">
+<div class="f full"><span class="legend">نوع العربية</span>
+<div class="cars" id="carPick" role="radiogroup" aria-label="نوع العربية" style="margin-top:6px"></div></div>
+<div class="f"><label for="from">مكان الانطلاق</label><input type="text" id="from" placeholder="مثال: مدينة نصر، القاهرة" autocomplete="off"></div>
+<div class="f"><label for="to">الوجهة</label><input type="text" id="to" placeholder="مثال: مطار القاهرة" autocomplete="off"></div>
+<div class="f"><label for="date">التاريخ</label><input type="date" id="date"></div>
+<div class="f"><label for="time">الساعة</label><input type="time" id="time"></div>
+<div class="f"><label for="name">الاسم</label><input type="text" id="name" autocomplete="name"></div>
+<div class="f"><label for="phone">رقم الموبايل</label><input type="tel" id="phone" inputmode="tel" autocomplete="tel" dir="ltr" style="text-align:right"></div>
+<div class="f full"><label for="note">ملاحظات (اختياري)</label><textarea id="note" placeholder="عدد الركاب، شنط، أي تفاصيل تانية"></textarea></div>
+</div>
+<p class="err" id="err" role="alert"></p>
+<button class="btn" type="submit" style="width:100%;margin-top:8px">راجع الحجز</button>
+</form>
+</div>
+<div class="done" id="done">
+<div class="tick">✓</div>
+<h2>راجع بياناتك</h2>
+<div class="sum" id="sum"></div>
+<a class="btn" id="wa" target="_blank" rel="noopener" style="width:100%;display:block">ابعت الحجز على واتساب</a>
+<p style="margin:14px 0 0"><a href="#book" id="edit" style="color:var(--mute)">تعديل البيانات</a></p>
+</div>
+</div>
+</div></section>
+
+<section id="why"><div class="wrap">
+<h2>ليه الحوت</h2>
+<p class="sub">بنفكر في مشوارك من أوله لآخره.</p>
+<div class="why">
+<div><h3>التزام بالمعاد</h3><p>العربية بتوصلك في الوقت المتفق عليه، من غير تأخير.</p></div>
+<div><h3>سواقين محترفين</h3><p>سواقين متدربين ومعاهم خبرة بالطرق، لراحتك وأمانك.</p></div>
+<div><h3>عربيات نضيفة ومجهزة</h3><p>كل عربية بتتفحص قبل المشوار، من سيدان لحد ميني باص.</p></div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div><b style="color:var(--gold2);font-family:'Reem Kufi',sans-serif">الحوت جروب</b> — رؤية أكبر، تأثير أعظم</div><div dir="ltr" id="ph"></div></div></footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
